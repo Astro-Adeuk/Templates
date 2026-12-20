@@ -17,16 +17,6 @@
     "$values": [
       {
         "$id": "4",
-        "$type": "NINA.Sequencer.SequenceItem.Utility.Annotation, NINA.Sequencer",
-        "Text": "This set of instructions will be executed in parallel and prepare your equipment to start a sequence. Add or remove items based on your requirements.",
-        "Parent": {
-          "$ref": "1"
-        },
-        "ErrorBehavior": 0,
-        "Attempts": 1
-      },
-      {
-        "$id": "5",
         "$type": "NINA.Sequencer.SequenceItem.Telescope.UnparkScope, NINA.Sequencer",
         "Parent": {
           "$ref": "1"
@@ -35,7 +25,7 @@
         "Attempts": 1
       },
       {
-        "$id": "6",
+        "$id": "5",
         "$type": "NINA.Sequencer.SequenceItem.Camera.CoolCamera, NINA.Sequencer",
         "Temperature": -10.0,
         "Duration": 0.0,
@@ -46,7 +36,7 @@
         "Attempts": 1
       },
       {
-        "$id": "7",
+        "$id": "6",
         "$type": "NINA.Sequencer.SequenceItem.Camera.DewHeater, NINA.Sequencer",
         "OnOff": true,
         "Parent": {
@@ -56,36 +46,81 @@
         "Attempts": 1
       },
       {
-        "$id": "8",
+        "$id": "7",
         "$type": "NINA.Sequencer.Container.SequentialContainer, NINA.Sequencer",
         "Strategy": {
           "$type": "NINA.Sequencer.Container.ExecutionStrategy.SequentialStrategy, NINA.Sequencer"
         },
         "Name": "Open Panel, Slew and Focus",
         "Conditions": {
-          "$id": "9",
+          "$id": "8",
           "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Conditions.ISequenceCondition, NINA.Sequencer]], System.ObjectModel",
           "$values": []
         },
         "IsExpanded": true,
         "Items": {
-          "$id": "10",
+          "$id": "9",
           "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.SequenceItem.ISequenceItem, NINA.Sequencer]], System.ObjectModel",
           "$values": [
             {
-              "$id": "11",
+              "$id": "10",
               "$type": "NINA.Sequencer.SequenceItem.FlatDevice.OpenCover, NINA.Sequencer",
               "Parent": {
-                "$ref": "8"
+                "$ref": "7"
               },
               "ErrorBehavior": 0,
               "Attempts": 1
             },
             {
-              "$id": "12",
+              "$id": "11",
+              "$type": "NINA.Sequencer.SequenceItem.FilterWheel.SwitchFilter, NINA.Sequencer",
+              "Filter": {
+                "$id": "12",
+                "$type": "NINA.Core.Model.Equipment.FilterInfo, NINA.Core",
+                "_name": "UV/IR Cut",
+                "_focusOffset": 0,
+                "_position": 3,
+                "_autoFocusExposureTime": -1.0,
+                "_autoFocusFilter": false,
+                "FlatWizardFilterSettings": {
+                  "$id": "13",
+                  "$type": "NINA.Core.Model.Equipment.FlatWizardFilterSettings, NINA.Core",
+                  "FlatWizardMode": 0,
+                  "HistogramMeanTarget": 0.4,
+                  "HistogramTolerance": 0.05,
+                  "MaxFlatExposureTime": 3.0,
+                  "MinFlatExposureTime": 0.2,
+                  "MaxAbsoluteFlatDeviceBrightness": 65,
+                  "MinAbsoluteFlatDeviceBrightness": 10,
+                  "Gain": -1,
+                  "Offset": -1,
+                  "Binning": {
+                    "$id": "14",
+                    "$type": "NINA.Core.Model.Equipment.BinningMode, NINA.Core",
+                    "X": 1,
+                    "Y": 1
+                  }
+                },
+                "_autoFocusBinning": {
+                  "$id": "15",
+                  "$type": "NINA.Core.Model.Equipment.BinningMode, NINA.Core",
+                  "X": 1,
+                  "Y": 1
+                },
+                "_autoFocusGain": -1,
+                "_autoFocusOffset": -1
+              },
+              "Parent": {
+                "$ref": "7"
+              },
+              "ErrorBehavior": 0,
+              "Attempts": 1
+            },
+            {
+              "$id": "16",
               "$type": "NINA.Sequencer.SequenceItem.Telescope.SlewScopeToAltAz, NINA.Sequencer",
               "Coordinates": {
-                "$id": "13",
+                "$id": "17",
                 "$type": "NINA.Astrometry.InputTopocentricCoordinates, NINA.Astrometry",
                 "AzDegrees": 90,
                 "AzMinutes": 0,
@@ -95,39 +130,39 @@
                 "AltSeconds": 0.0
               },
               "Parent": {
-                "$ref": "8"
+                "$ref": "7"
               },
               "ErrorBehavior": 0,
               "Attempts": 1
             },
             {
-              "$id": "14",
+              "$id": "18",
               "$type": "NINA.Sequencer.SequenceItem.Telescope.SetTracking, NINA.Sequencer",
               "TrackingMode": 0,
               "Parent": {
-                "$ref": "8"
+                "$ref": "7"
               },
               "ErrorBehavior": 0,
               "Attempts": 1
             },
             {
-              "$id": "15",
+              "$id": "19",
               "$type": "NINA.Sequencer.SequenceItem.Autofocus.RunAutofocus, NINA.Sequencer",
               "Parent": {
-                "$ref": "8"
+                "$ref": "7"
               },
               "ErrorBehavior": 0,
               "Attempts": 1
             },
             {
-              "$id": "16",
+              "$id": "20",
               "$type": "DaleGhent.NINA.GroundStation.SendToPushover.SendToPushover, DaleGhent.NINA.GroundStation",
               "Title": "Startup Sequence Notification",
               "Message": "Panel open and initial auto focus comeplete ",
               "Priority": 0,
               "NotificationSound": 1,
               "Parent": {
-                "$ref": "8"
+                "$ref": "7"
               },
               "ErrorBehavior": 0,
               "Attempts": 1
@@ -135,7 +170,7 @@
           ]
         },
         "Triggers": {
-          "$id": "17",
+          "$id": "21",
           "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Trigger.ISequenceTrigger, NINA.Sequencer]], System.ObjectModel",
           "$values": []
         },
@@ -148,7 +183,7 @@
     ]
   },
   "Triggers": {
-    "$id": "18",
+    "$id": "22",
     "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Trigger.ISequenceTrigger, NINA.Sequencer]], System.ObjectModel",
     "$values": []
   },
