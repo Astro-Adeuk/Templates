@@ -34,13 +34,13 @@
           "Coordinates": {
             "$id": "7",
             "$type": "NINA.Astrometry.InputCoordinates, NINA.Astrometry",
-            "RAHours": 23,
-            "RAMinutes": 20,
-            "RASeconds": 48.3,
+            "RAHours": 0,
+            "RAMinutes": 0,
+            "RASeconds": 0.0,
             "NegativeDec": false,
-            "DecDegrees": 61,
-            "DecMinutes": 12,
-            "DecSeconds": 6.00001
+            "DecDegrees": 0,
+            "DecMinutes": 0,
+            "DecSeconds": 0.0
           },
           "Offset": 53.0,
           "Comparator": 1
@@ -59,7 +59,7 @@
       {
         "$id": "9",
         "$type": "NINA.Sequencer.SequenceItem.Utility.Annotation, NINA.Sequencer",
-        "Text": "Check connection to main PC and tun on Awake!",
+        "Text": "Check connection to main PC and tun on Awake! {\\\\MAIN-ASTRO-PC\\Astro-Transfer\\Data_From_Telescope}",
         "Parent": {
           "$ref": "1"
         },
@@ -296,13 +296,13 @@
         "Coordinates": {
           "$id": "38",
           "$type": "NINA.Astrometry.InputCoordinates, NINA.Astrometry",
-          "RAHours": 23,
-          "RAMinutes": 20,
-          "RASeconds": 48.3,
+          "RAHours": 0,
+          "RAMinutes": 0,
+          "RASeconds": 0.0,
           "NegativeDec": false,
-          "DecDegrees": 61,
-          "DecMinutes": 12,
-          "DecSeconds": 6.00001
+          "DecDegrees": 0,
+          "DecMinutes": 0,
+          "DecSeconds": 0.0
         },
         "DistanceArcMinutes": 4.0,
         "AfterExposures": 3,

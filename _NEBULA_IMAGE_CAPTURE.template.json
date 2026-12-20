@@ -159,7 +159,7 @@
             {
               "$id": "21",
               "$type": "NINA.Sequencer.SequenceItem.Utility.Annotation, NINA.Sequencer",
-              "Text": "Check connection to main PC and tun on Awake!",
+              "Text": "Check connection to main PC and tun on Awake! {\\\\MAIN-ASTRO-PC\\Astro-Transfer\\Data_From_Telescope}",
               "Parent": {
                 "$ref": "13"
               },
