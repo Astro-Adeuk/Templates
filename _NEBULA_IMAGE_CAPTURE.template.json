@@ -28,7 +28,7 @@
   "Strategy": {
     "$type": "NINA.Sequencer.Container.ExecutionStrategy.SequentialStrategy, NINA.Sequencer"
   },
-  "Name": "_Nebula_Image_Capture",
+  "Name": "_NEBULA_IMAGE_CAPTURE",
   "Conditions": {
     "$id": "5",
     "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Conditions.ISequenceCondition, NINA.Sequencer]], System.ObjectModel",
@@ -97,32 +97,10 @@
         },
         "ErrorBehavior": 0,
         "Attempts": 1
-      },
-      {
-        "$id": "13",
-        "$type": "NINA.Sequencer.Container.SequentialContainer, NINA.Sequencer",
-        "Strategy": {
-          "$type": "NINA.Sequencer.Container.ExecutionStrategy.SequentialStrategy, NINA.Sequencer"
-        },
-        "Name": "OSC_IMAGE_CAPTURE",
-        "Conditions": {
-          "$id": "14",
-          "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Conditions.ISequenceCondition, NINA.Sequencer]], System.ObjectModel",
-          "$values": [
-            {
-              "$id": "15",
-              "$type": "NINA.Sequencer.Conditions.TimeCondition, NINA.Sequencer",
-<<<<<<< Updated upstream
-              "Hours": 5,
-              "Minutes": 59,
-              "MinutesOffset": 0,
-              "Seconds": 42,
-=======
               "Hours": 6,
               "Minutes": 8,
               "MinutesOffset": 0,
               "Seconds": 30,
->>>>>>> Stashed changes
               "SelectedProvider": {
                 "$id": "16",
                 "$type": "NINA.Sequencer.Utility.DateTimeProvider.DawnProvider, NINA.Sequencer"
@@ -166,11 +144,7 @@
             {
               "$id": "21",
               "$type": "NINA.Sequencer.SequenceItem.Utility.Annotation, NINA.Sequencer",
-<<<<<<< Updated upstream
-              "Text": "SET THE NUMBER OF REQUIRED SUBS, EXPOSURE TIME, FILTER & DITHER",
-=======
               "Text": "Check connection to main PC and tun on Awake!",
->>>>>>> Stashed changes
               "Parent": {
                 "$ref": "13"
               },
@@ -179,8 +153,6 @@
             },
             {
               "$id": "22",
-<<<<<<< Updated upstream
-=======
               "$type": "RemoteCopy.NINAPlugin.Instructions.RobocopyStart, RemoteCopy.NINAPlugin",
               "RobocopySrc": "C:\\Users\\Astro\\!Astro DataBase\\",
               "RobocopyDst": "\\\\MAIN-ASTRO-PC\\Astro-Transfer\\Data_From_Telescope",
@@ -202,7 +174,6 @@
             },
             {
               "$id": "24",
->>>>>>> Stashed changes
               "$type": "NINA.Sequencer.SequenceItem.Imaging.SmartExposure, NINA.Sequencer",
               "ErrorBehavior": 0,
               "Attempts": 1,
@@ -211,44 +182,22 @@
               },
               "Name": "Smart Exposure",
               "Conditions": {
-<<<<<<< Updated upstream
-                "$id": "23",
-                "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Conditions.ISequenceCondition, NINA.Sequencer]], System.ObjectModel",
-                "$values": [
-                  {
-                    "$id": "24",
-=======
                 "$id": "25",
                 "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Conditions.ISequenceCondition, NINA.Sequencer]], System.ObjectModel",
                 "$values": [
                   {
                     "$id": "26",
->>>>>>> Stashed changes
                     "$type": "NINA.Sequencer.Conditions.LoopCondition, NINA.Sequencer",
                     "CompletedIterations": 0,
                     "Iterations": 150,
                     "Parent": {
-<<<<<<< Updated upstream
-                      "$ref": "22"
-=======
                       "$ref": "24"
->>>>>>> Stashed changes
                     }
                   }
                 ]
               },
               "IsExpanded": false,
               "Items": {
-<<<<<<< Updated upstream
-                "$id": "25",
-                "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.SequenceItem.ISequenceItem, NINA.Sequencer]], System.ObjectModel",
-                "$values": [
-                  {
-                    "$id": "26",
-                    "$type": "NINA.Sequencer.SequenceItem.FilterWheel.SwitchFilter, NINA.Sequencer",
-                    "Filter": {
-                      "$id": "27",
-=======
                 "$id": "27",
                 "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.SequenceItem.ISequenceItem, NINA.Sequencer]], System.ObjectModel",
                 "$values": [
@@ -257,7 +206,6 @@
                     "$type": "NINA.Sequencer.SequenceItem.FilterWheel.SwitchFilter, NINA.Sequencer",
                     "Filter": {
                       "$id": "29",
->>>>>>> Stashed changes
                       "$type": "NINA.Core.Model.Equipment.FilterInfo, NINA.Core",
                       "_name": "L-Ultimate",
                       "_focusOffset": 0,
@@ -265,21 +213,6 @@
                       "_autoFocusExposureTime": 10.0,
                       "_autoFocusFilter": false,
                       "FlatWizardFilterSettings": {
-<<<<<<< Updated upstream
-                        "$id": "28",
-                        "$type": "NINA.Core.Model.Equipment.FlatWizardFilterSettings, NINA.Core",
-                        "FlatWizardMode": 0,
-                        "HistogramMeanTarget": 0.4,
-                        "HistogramTolerance": 0.05,
-                        "MaxFlatExposureTime": 3.0,
-                        "MinFlatExposureTime": 2.0,
-                        "MaxAbsoluteFlatDeviceBrightness": 1000,
-                        "MinAbsoluteFlatDeviceBrightness": 700,
-                        "Gain": -1,
-                        "Offset": -1,
-                        "Binning": {
-                          "$id": "29",
-=======
                         "$id": "30",
                         "$type": "NINA.Core.Model.Equipment.FlatWizardFilterSettings, NINA.Core",
                         "FlatWizardMode": 0,
@@ -293,18 +226,13 @@
                         "Offset": -1,
                         "Binning": {
                           "$id": "31",
->>>>>>> Stashed changes
                           "$type": "NINA.Core.Model.Equipment.BinningMode, NINA.Core",
                           "X": 1,
                           "Y": 1
                         }
                       },
                       "_autoFocusBinning": {
-<<<<<<< Updated upstream
-                        "$id": "30",
-=======
                         "$id": "32",
->>>>>>> Stashed changes
                         "$type": "NINA.Core.Model.Equipment.BinningMode, NINA.Core",
                         "X": 1,
                         "Y": 1
@@ -313,31 +241,19 @@
                       "_autoFocusOffset": -1
                     },
                     "Parent": {
-<<<<<<< Updated upstream
-                      "$ref": "22"
-=======
                       "$ref": "24"
->>>>>>> Stashed changes
                     },
                     "ErrorBehavior": 0,
                     "Attempts": 1
                   },
                   {
-<<<<<<< Updated upstream
-                    "$id": "31",
-=======
                     "$id": "33",
->>>>>>> Stashed changes
                     "$type": "NINA.Sequencer.SequenceItem.Imaging.TakeExposure, NINA.Sequencer",
                     "ExposureTime": 300.0,
                     "Gain": -1,
                     "Offset": -1,
                     "Binning": {
-<<<<<<< Updated upstream
-                      "$id": "32",
-=======
                       "$id": "34",
->>>>>>> Stashed changes
                       "$type": "NINA.Core.Model.Equipment.BinningMode, NINA.Core",
                       "X": 1,
                       "Y": 1
@@ -345,11 +261,7 @@
                     "ImageType": "LIGHT",
                     "ExposureCount": 0,
                     "Parent": {
-<<<<<<< Updated upstream
-                      "$ref": "22"
-=======
                       "$ref": "24"
->>>>>>> Stashed changes
                     },
                     "ErrorBehavior": 0,
                     "Attempts": 1
@@ -357,20 +269,6 @@
                 ]
               },
               "Triggers": {
-<<<<<<< Updated upstream
-                "$id": "33",
-                "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Trigger.ISequenceTrigger, NINA.Sequencer]], System.ObjectModel",
-                "$values": [
-                  {
-                    "$id": "34",
-                    "$type": "NINA.Sequencer.Trigger.Guider.DitherAfterExposures, NINA.Sequencer",
-                    "AfterExposures": 1,
-                    "Parent": {
-                      "$ref": "22"
-                    },
-                    "TriggerRunner": {
-                      "$id": "35",
-=======
                 "$id": "35",
                 "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Trigger.ISequenceTrigger, NINA.Sequencer]], System.ObjectModel",
                 "$values": [
@@ -383,33 +281,18 @@
                     },
                     "TriggerRunner": {
                       "$id": "37",
->>>>>>> Stashed changes
                       "$type": "NINA.Sequencer.Container.SequentialContainer, NINA.Sequencer",
                       "Strategy": {
                         "$type": "NINA.Sequencer.Container.ExecutionStrategy.SequentialStrategy, NINA.Sequencer"
                       },
                       "Name": null,
                       "Conditions": {
-<<<<<<< Updated upstream
-                        "$id": "36",
-=======
                         "$id": "38",
->>>>>>> Stashed changes
                         "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Conditions.ISequenceCondition, NINA.Sequencer]], System.ObjectModel",
                         "$values": []
                       },
                       "IsExpanded": true,
                       "Items": {
-<<<<<<< Updated upstream
-                        "$id": "37",
-                        "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.SequenceItem.ISequenceItem, NINA.Sequencer]], System.ObjectModel",
-                        "$values": [
-                          {
-                            "$id": "38",
-                            "$type": "NINA.Sequencer.SequenceItem.Guider.Dither, NINA.Sequencer",
-                            "Parent": {
-                              "$ref": "35"
-=======
                         "$id": "39",
                         "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.SequenceItem.ISequenceItem, NINA.Sequencer]], System.ObjectModel",
                         "$values": [
@@ -418,7 +301,6 @@
                             "$type": "NINA.Sequencer.SequenceItem.Guider.Dither, NINA.Sequencer",
                             "Parent": {
                               "$ref": "37"
->>>>>>> Stashed changes
                             },
                             "ErrorBehavior": 0,
                             "Attempts": 1
@@ -426,11 +308,7 @@
                         ]
                       },
                       "Triggers": {
-<<<<<<< Updated upstream
-                        "$id": "39",
-=======
                         "$id": "41",
->>>>>>> Stashed changes
                         "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Trigger.ISequenceTrigger, NINA.Sequencer]], System.ObjectModel",
                         "$values": []
                       },
@@ -448,19 +326,11 @@
           ]
         },
         "Triggers": {
-<<<<<<< Updated upstream
-          "$id": "40",
-          "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Trigger.ISequenceTrigger, NINA.Sequencer]], System.ObjectModel",
-          "$values": [
-            {
-              "$id": "41",
-=======
           "$id": "42",
           "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Trigger.ISequenceTrigger, NINA.Sequencer]], System.ObjectModel",
           "$values": [
             {
               "$id": "43",
->>>>>>> Stashed changes
               "$type": "NINA.Sequencer.Trigger.Autofocus.AutofocusAfterHFRIncreaseTrigger, NINA.Sequencer",
               "Amount": 10.0,
               "SampleSize": 10,
@@ -468,37 +338,19 @@
                 "$ref": "13"
               },
               "TriggerRunner": {
-<<<<<<< Updated upstream
-                "$id": "42",
-=======
                 "$id": "44",
->>>>>>> Stashed changes
                 "$type": "NINA.Sequencer.Container.SequentialContainer, NINA.Sequencer",
                 "Strategy": {
                   "$type": "NINA.Sequencer.Container.ExecutionStrategy.SequentialStrategy, NINA.Sequencer"
                 },
                 "Name": null,
                 "Conditions": {
-<<<<<<< Updated upstream
-                  "$id": "43",
-=======
                   "$id": "45",
->>>>>>> Stashed changes
                   "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Conditions.ISequenceCondition, NINA.Sequencer]], System.ObjectModel",
                   "$values": []
                 },
                 "IsExpanded": true,
                 "Items": {
-<<<<<<< Updated upstream
-                  "$id": "44",
-                  "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.SequenceItem.ISequenceItem, NINA.Sequencer]], System.ObjectModel",
-                  "$values": [
-                    {
-                      "$id": "45",
-                      "$type": "NINA.Sequencer.SequenceItem.Autofocus.RunAutofocus, NINA.Sequencer",
-                      "Parent": {
-                        "$ref": "42"
-=======
                   "$id": "46",
                   "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.SequenceItem.ISequenceItem, NINA.Sequencer]], System.ObjectModel",
                   "$values": [
@@ -507,7 +359,6 @@
                       "$type": "NINA.Sequencer.SequenceItem.Autofocus.RunAutofocus, NINA.Sequencer",
                       "Parent": {
                         "$ref": "44"
->>>>>>> Stashed changes
                       },
                       "ErrorBehavior": 0,
                       "Attempts": 1
@@ -515,11 +366,7 @@
                   ]
                 },
                 "Triggers": {
-<<<<<<< Updated upstream
-                  "$id": "46",
-=======
                   "$id": "48",
->>>>>>> Stashed changes
                   "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Trigger.ISequenceTrigger, NINA.Sequencer]], System.ObjectModel",
                   "$values": []
                 },
@@ -529,17 +376,10 @@
               }
             },
             {
-<<<<<<< Updated upstream
-              "$id": "47",
-              "$type": "NINA.Sequencer.Trigger.Platesolving.CenterAfterDriftTrigger, NINA.Sequencer",
-              "Coordinates": {
-                "$id": "48",
-=======
               "$id": "49",
               "$type": "NINA.Sequencer.Trigger.Platesolving.CenterAfterDriftTrigger, NINA.Sequencer",
               "Coordinates": {
                 "$id": "50",
->>>>>>> Stashed changes
                 "$type": "NINA.Astrometry.InputCoordinates, NINA.Astrometry",
                 "RAHours": 0,
                 "RAMinutes": 0,
@@ -555,41 +395,25 @@
                 "$ref": "13"
               },
               "TriggerRunner": {
-<<<<<<< Updated upstream
-                "$id": "49",
-=======
                 "$id": "51",
->>>>>>> Stashed changes
                 "$type": "NINA.Sequencer.Container.SequentialContainer, NINA.Sequencer",
                 "Strategy": {
                   "$type": "NINA.Sequencer.Container.ExecutionStrategy.SequentialStrategy, NINA.Sequencer"
                 },
                 "Name": null,
                 "Conditions": {
-<<<<<<< Updated upstream
-                  "$id": "50",
-=======
                   "$id": "52",
->>>>>>> Stashed changes
                   "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Conditions.ISequenceCondition, NINA.Sequencer]], System.ObjectModel",
                   "$values": []
                 },
                 "IsExpanded": true,
                 "Items": {
-<<<<<<< Updated upstream
-                  "$id": "51",
-=======
                   "$id": "53",
->>>>>>> Stashed changes
                   "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.SequenceItem.ISequenceItem, NINA.Sequencer]], System.ObjectModel",
                   "$values": []
                 },
                 "Triggers": {
-<<<<<<< Updated upstream
-                  "$id": "52",
-=======
                   "$id": "54",
->>>>>>> Stashed changes
                   "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Trigger.ISequenceTrigger, NINA.Sequencer]], System.ObjectModel",
                   "$values": []
                 },
@@ -599,47 +423,25 @@
               }
             },
             {
-<<<<<<< Updated upstream
-              "$id": "53",
-=======
               "$id": "55",
->>>>>>> Stashed changes
               "$type": "NINA.Sequencer.Trigger.Autofocus.AutofocusAfterFilterChange, NINA.Sequencer",
               "Parent": {
                 "$ref": "13"
               },
               "TriggerRunner": {
-<<<<<<< Updated upstream
-                "$id": "54",
-=======
                 "$id": "56",
->>>>>>> Stashed changes
                 "$type": "NINA.Sequencer.Container.SequentialContainer, NINA.Sequencer",
                 "Strategy": {
                   "$type": "NINA.Sequencer.Container.ExecutionStrategy.SequentialStrategy, NINA.Sequencer"
                 },
                 "Name": null,
                 "Conditions": {
-<<<<<<< Updated upstream
-                  "$id": "55",
-=======
                   "$id": "57",
->>>>>>> Stashed changes
                   "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Conditions.ISequenceCondition, NINA.Sequencer]], System.ObjectModel",
                   "$values": []
                 },
                 "IsExpanded": true,
                 "Items": {
-<<<<<<< Updated upstream
-                  "$id": "56",
-                  "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.SequenceItem.ISequenceItem, NINA.Sequencer]], System.ObjectModel",
-                  "$values": [
-                    {
-                      "$id": "57",
-                      "$type": "NINA.Sequencer.SequenceItem.Autofocus.RunAutofocus, NINA.Sequencer",
-                      "Parent": {
-                        "$ref": "54"
-=======
                   "$id": "58",
                   "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.SequenceItem.ISequenceItem, NINA.Sequencer]], System.ObjectModel",
                   "$values": [
@@ -648,7 +450,6 @@
                       "$type": "NINA.Sequencer.SequenceItem.Autofocus.RunAutofocus, NINA.Sequencer",
                       "Parent": {
                         "$ref": "56"
->>>>>>> Stashed changes
                       },
                       "ErrorBehavior": 0,
                       "Attempts": 1
@@ -656,11 +457,7 @@
                   ]
                 },
                 "Triggers": {
-<<<<<<< Updated upstream
-                  "$id": "58",
-=======
                   "$id": "60",
->>>>>>> Stashed changes
                   "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Trigger.ISequenceTrigger, NINA.Sequencer]], System.ObjectModel",
                   "$values": []
                 },
@@ -676,23 +473,24 @@
         },
         "ErrorBehavior": 0,
         "Attempts": 1
+=======
+>>>>>>> dff9e114db7557fcc6c87c627deb75e00d0445ed
       }
     ]
   },
   "Triggers": {
-<<<<<<< Updated upstream
-    "$id": "59",
-    "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Trigger.ISequenceTrigger, NINA.Sequencer]], System.ObjectModel",
-    "$values": [
-      {
-        "$id": "60",
-=======
     "$id": "61",
     "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Trigger.ISequenceTrigger, NINA.Sequencer]], System.ObjectModel",
     "$values": [
       {
         "$id": "62",
->>>>>>> Stashed changes
+=======
+    "$id": "13",
+    "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Trigger.ISequenceTrigger, NINA.Sequencer]], System.ObjectModel",
+    "$values": [
+      {
+        "$id": "14",
+>>>>>>> dff9e114db7557fcc6c87c627deb75e00d0445ed
         "$type": "DaleGhent.NINA.GroundStation.FailuresToPushoverTrigger.FailuresToPushoverTrigger, DaleGhent.NINA.GroundStation",
         "Priority": 2,
         "NotificationSound": 15,
@@ -700,41 +498,37 @@
           "$ref": "1"
         },
         "TriggerRunner": {
-<<<<<<< Updated upstream
-          "$id": "61",
-=======
           "$id": "63",
->>>>>>> Stashed changes
+=======
+          "$id": "15",
+>>>>>>> dff9e114db7557fcc6c87c627deb75e00d0445ed
           "$type": "NINA.Sequencer.Container.SequentialContainer, NINA.Sequencer",
           "Strategy": {
             "$type": "NINA.Sequencer.Container.ExecutionStrategy.SequentialStrategy, NINA.Sequencer"
           },
           "Name": null,
           "Conditions": {
-<<<<<<< Updated upstream
-            "$id": "62",
-=======
             "$id": "64",
->>>>>>> Stashed changes
+=======
+            "$id": "16",
+>>>>>>> dff9e114db7557fcc6c87c627deb75e00d0445ed
             "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Conditions.ISequenceCondition, NINA.Sequencer]], System.ObjectModel",
             "$values": []
           },
           "IsExpanded": true,
           "Items": {
-<<<<<<< Updated upstream
-            "$id": "63",
-=======
             "$id": "65",
->>>>>>> Stashed changes
+=======
+            "$id": "17",
+>>>>>>> dff9e114db7557fcc6c87c627deb75e00d0445ed
             "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.SequenceItem.ISequenceItem, NINA.Sequencer]], System.ObjectModel",
             "$values": []
           },
           "Triggers": {
-<<<<<<< Updated upstream
-            "$id": "64",
-=======
             "$id": "66",
->>>>>>> Stashed changes
+=======
+            "$id": "18",
+>>>>>>> dff9e114db7557fcc6c87c627deb75e00d0445ed
             "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Trigger.ISequenceTrigger, NINA.Sequencer]], System.ObjectModel",
             "$values": []
           },
@@ -744,51 +538,46 @@
         }
       },
       {
-<<<<<<< Updated upstream
-        "$id": "65",
-=======
         "$id": "67",
->>>>>>> Stashed changes
+=======
+        "$id": "19",
+>>>>>>> dff9e114db7557fcc6c87c627deb75e00d0445ed
         "$type": "NINA.Sequencer.Trigger.MeridianFlip.MeridianFlipTrigger, NINA.Sequencer",
         "Parent": {
           "$ref": "1"
         },
         "TriggerRunner": {
-<<<<<<< Updated upstream
-          "$id": "66",
-=======
           "$id": "68",
->>>>>>> Stashed changes
+=======
+          "$id": "20",
+>>>>>>> dff9e114db7557fcc6c87c627deb75e00d0445ed
           "$type": "NINA.Sequencer.Container.SequentialContainer, NINA.Sequencer",
           "Strategy": {
             "$type": "NINA.Sequencer.Container.ExecutionStrategy.SequentialStrategy, NINA.Sequencer"
           },
           "Name": null,
           "Conditions": {
-<<<<<<< Updated upstream
-            "$id": "67",
-=======
             "$id": "69",
->>>>>>> Stashed changes
+=======
+            "$id": "21",
+>>>>>>> dff9e114db7557fcc6c87c627deb75e00d0445ed
             "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Conditions.ISequenceCondition, NINA.Sequencer]], System.ObjectModel",
             "$values": []
           },
           "IsExpanded": true,
           "Items": {
-<<<<<<< Updated upstream
-            "$id": "68",
-=======
             "$id": "70",
->>>>>>> Stashed changes
+=======
+            "$id": "22",
+>>>>>>> dff9e114db7557fcc6c87c627deb75e00d0445ed
             "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.SequenceItem.ISequenceItem, NINA.Sequencer]], System.ObjectModel",
             "$values": []
           },
           "Triggers": {
-<<<<<<< Updated upstream
-            "$id": "69",
-=======
             "$id": "71",
->>>>>>> Stashed changes
+=======
+            "$id": "23",
+>>>>>>> dff9e114db7557fcc6c87c627deb75e00d0445ed
             "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Trigger.ISequenceTrigger, NINA.Sequencer]], System.ObjectModel",
             "$values": []
           },
