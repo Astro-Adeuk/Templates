@@ -28,57 +28,23 @@
       {
         "$id": "5",
         "$type": "NINA.Sequencer.SequenceItem.Utility.WaitForTimeSpan, NINA.Sequencer",
-        "Time": 3.0,
+        "TimeExpression": {
+          "$id": "6",
+          "$type": "NINA.Sequencer.Logic.Expression, NINA.Sequencer",
+          "Definition": "2"
+        },
         "Parent": {
           "$ref": "1"
         },
         "ErrorBehavior": 0,
-        "Attempts": 1
+        "Attempts": 1,
+        "Time": 2.0,
+        "TimeDefinition": "2"
       },
       {
         "$id": "6",
         "$type": "NINA.Sequencer.SequenceItem.Connect.ConnectEquipment, NINA.Sequencer",
         "SelectedDevice": "Filter Wheel",
-        "Parent": {
-          "$ref": "1"
-        },
-        "ErrorBehavior": 0,
-        "Attempts": 1
-      },
-      {
-        "$id": "7",
-        "$type": "NINA.Sequencer.SequenceItem.Utility.WaitForTimeSpan, NINA.Sequencer",
-        "Time": 3.0,
-        "Parent": {
-          "$ref": "1"
-        },
-        "ErrorBehavior": 0,
-        "Attempts": 1
-      },
-      {
-        "$id": "8",
-        "$type": "NINA.Sequencer.SequenceItem.Connect.ConnectEquipment, NINA.Sequencer",
-        "SelectedDevice": "Focuser",
-        "Parent": {
-          "$ref": "1"
-        },
-        "ErrorBehavior": 0,
-        "Attempts": 1
-      },
-      {
-        "$id": "9",
-        "$type": "NINA.Sequencer.SequenceItem.Utility.WaitForTimeSpan, NINA.Sequencer",
-        "Time": 3.0,
-        "Parent": {
-          "$ref": "1"
-        },
-        "ErrorBehavior": 0,
-        "Attempts": 1
-      },
-      {
-        "$id": "10",
-        "$type": "NINA.Sequencer.SequenceItem.Connect.ConnectEquipment, NINA.Sequencer",
-        "SelectedDevice": "Mount",
         "Parent": {
           "$ref": "1"
         },
@@ -96,9 +62,32 @@
         "Attempts": 1
       },
       {
-        "$id": "12",
-        "$type": "NINA.Sequencer.SequenceItem.Connect.ConnectEquipment, NINA.Sequencer",
-        "SelectedDevice": "Guider",
+        "$id": "7",
+        "$type": "NINA.Sequencer.SequenceItem.Camera.CoolCamera, NINA.Sequencer",
+        "TemperatureExpression": {
+          "$id": "8",
+          "$type": "NINA.Sequencer.Logic.Expression, NINA.Sequencer",
+          "Definition": ""
+        },
+        "DurationExpression": {
+          "$id": "9",
+          "$type": "NINA.Sequencer.Logic.Expression, NINA.Sequencer",
+          "Definition": ""
+        },
+        "Parent": {
+          "$ref": "1"
+        },
+        "ErrorBehavior": 0,
+        "Attempts": 1,
+        "Temperature": 0.0,
+        "Duration": 0.0,
+        "TemperatureDefinition": "",
+        "DurationDefinition": ""
+      },
+      {
+        "$id": "10",
+        "$type": "NINA.Sequencer.SequenceItem.Camera.DewHeater, NINA.Sequencer",
+        "OnOff": true,
         "Parent": {
           "$ref": "1"
         },
@@ -106,19 +95,35 @@
         "Attempts": 1
       },
       {
-        "$id": "13",
-        "$type": "NINA.Sequencer.SequenceItem.Utility.WaitForTimeSpan, NINA.Sequencer",
-        "Time": 3.0,
+        "$id": "11",
+        "$type": "NINA.Sequencer.SequenceItem.Connect.ConnectEquipment, NINA.Sequencer",
+        "SelectedDevice": "Focuser",
         "Parent": {
           "$ref": "1"
         },
         "ErrorBehavior": 0,
         "Attempts": 1
+      },
+      {
+        "$id": "12",
+        "$type": "NINA.Sequencer.SequenceItem.Utility.WaitForTimeSpan, NINA.Sequencer",
+        "TimeExpression": {
+          "$id": "13",
+          "$type": "NINA.Sequencer.Logic.Expression, NINA.Sequencer",
+          "Definition": "2"
+        },
+        "Parent": {
+          "$ref": "1"
+        },
+        "ErrorBehavior": 0,
+        "Attempts": 1,
+        "Time": 2.0,
+        "TimeDefinition": "2"
       },
       {
         "$id": "14",
         "$type": "NINA.Sequencer.SequenceItem.Connect.ConnectEquipment, NINA.Sequencer",
-        "SelectedDevice": "Rotator",
+        "SelectedDevice": "Mount",
         "Parent": {
           "$ref": "1"
         },
@@ -128,27 +133,23 @@
       {
         "$id": "15",
         "$type": "NINA.Sequencer.SequenceItem.Utility.WaitForTimeSpan, NINA.Sequencer",
-        "Time": 3.0,
+        "TimeExpression": {
+          "$id": "16",
+          "$type": "NINA.Sequencer.Logic.Expression, NINA.Sequencer",
+          "Definition": "2"
+        },
         "Parent": {
           "$ref": "1"
         },
         "ErrorBehavior": 0,
-        "Attempts": 1
-      },
-      {
-        "$id": "16",
-        "$type": "NINA.Sequencer.SequenceItem.Connect.ConnectEquipment, NINA.Sequencer",
-        "SelectedDevice": "Flat Panel",
-        "Parent": {
-          "$ref": "1"
-        },
-        "ErrorBehavior": 0,
-        "Attempts": 1
+        "Attempts": 1,
+        "Time": 2.0,
+        "TimeDefinition": "2"
       },
       {
         "$id": "17",
-        "$type": "NINA.Sequencer.SequenceItem.Utility.WaitForTimeSpan, NINA.Sequencer",
-        "Time": 3.0,
+        "$type": "NINA.Sequencer.SequenceItem.Connect.ConnectEquipment, NINA.Sequencer",
+        "SelectedDevice": "Guider",
         "Parent": {
           "$ref": "1"
         },
@@ -157,28 +158,24 @@
       },
       {
         "$id": "18",
-        "$type": "NINA.Sequencer.SequenceItem.Connect.ConnectEquipment, NINA.Sequencer",
-        "SelectedDevice": "Switch",
-        "Parent": {
-          "$ref": "1"
-        },
-        "ErrorBehavior": 0,
-        "Attempts": 1
-      },
-      {
-        "$id": "19",
         "$type": "NINA.Sequencer.SequenceItem.Utility.WaitForTimeSpan, NINA.Sequencer",
-        "Time": 3.0,
+        "TimeExpression": {
+          "$id": "19",
+          "$type": "NINA.Sequencer.Logic.Expression, NINA.Sequencer",
+          "Definition": "2"
+        },
         "Parent": {
           "$ref": "1"
         },
         "ErrorBehavior": 0,
-        "Attempts": 1
+        "Attempts": 1,
+        "Time": 2.0,
+        "TimeDefinition": "2"
       },
       {
         "$id": "20",
         "$type": "NINA.Sequencer.SequenceItem.Connect.ConnectEquipment, NINA.Sequencer",
-        "SelectedDevice": "Weather",
+        "SelectedDevice": "Rotator",
         "Parent": {
           "$ref": "1"
         },
@@ -188,7 +185,23 @@
       {
         "$id": "21",
         "$type": "NINA.Sequencer.SequenceItem.Utility.WaitForTimeSpan, NINA.Sequencer",
-        "Time": 3.0,
+        "TimeExpression": {
+          "$id": "22",
+          "$type": "NINA.Sequencer.Logic.Expression, NINA.Sequencer",
+          "Definition": "2"
+        },
+        "Parent": {
+          "$ref": "1"
+        },
+        "ErrorBehavior": 0,
+        "Attempts": 1,
+        "Time": 2.0,
+        "TimeDefinition": "2"
+      },
+      {
+        "$id": "23",
+        "$type": "NINA.Sequencer.SequenceItem.Connect.ConnectEquipment, NINA.Sequencer",
+        "SelectedDevice": "Flat Panel",
         "Parent": {
           "$ref": "1"
         },
@@ -196,8 +209,100 @@
         "Attempts": 1
       },
       {
-        "$id": "22",
+        "$id": "24",
+        "$type": "NINA.Sequencer.SequenceItem.Utility.WaitForTimeSpan, NINA.Sequencer",
+        "TimeExpression": {
+          "$id": "25",
+          "$type": "NINA.Sequencer.Logic.Expression, NINA.Sequencer",
+          "Definition": "2"
+        },
+        "Parent": {
+          "$ref": "1"
+        },
+        "ErrorBehavior": 0,
+        "Attempts": 1,
+        "Time": 2.0,
+        "TimeDefinition": "2"
+      },
+      {
+        "$id": "26",
         "$type": "NINA.Sequencer.SequenceItem.Connect.ConnectEquipment, NINA.Sequencer",
+        "SelectedDevice": "Switch",
+        "Parent": {
+          "$ref": "1"
+        },
+        "ErrorBehavior": 0,
+        "Attempts": 1
+      },
+      {
+        "$id": "27",
+        "$type": "NINA.Sequencer.SequenceItem.Utility.WaitForTimeSpan, NINA.Sequencer",
+        "TimeExpression": {
+          "$id": "28",
+          "$type": "NINA.Sequencer.Logic.Expression, NINA.Sequencer",
+          "Definition": "2"
+        },
+        "Parent": {
+          "$ref": "1"
+        },
+        "ErrorBehavior": 0,
+        "Attempts": 1,
+        "Time": 2.0,
+        "TimeDefinition": "2"
+      },
+      {
+        "$id": "29",
+        "$type": "NINA.Sequencer.SequenceItem.Connect.ConnectEquipment, NINA.Sequencer",
+        "SelectedDevice": "Weather",
+        "Parent": {
+          "$ref": "1"
+        },
+        "ErrorBehavior": 0,
+        "Attempts": 1
+      },
+      {
+        "$id": "30",
+        "$type": "NINA.Sequencer.SequenceItem.Utility.WaitForTimeSpan, NINA.Sequencer",
+        "TimeExpression": {
+          "$id": "31",
+          "$type": "NINA.Sequencer.Logic.Expression, NINA.Sequencer",
+          "Definition": "2"
+        },
+        "Parent": {
+          "$ref": "1"
+        },
+        "ErrorBehavior": 0,
+        "Attempts": 1,
+        "Time": 2.0,
+        "TimeDefinition": "2"
+      },
+      {
+        "$id": "32",
+        "$type": "NINA.Sequencer.SequenceItem.Connect.ConnectEquipment, NINA.Sequencer",
+        "SelectedDevice": "Weather",
+        "Parent": {
+          "$ref": "1"
+        },
+        "ErrorBehavior": 0,
+        "Attempts": 1
+      },
+      {
+        "$id": "33",
+        "$type": "NINA.Sequencer.SequenceItem.Utility.WaitForTimeSpan, NINA.Sequencer",
+        "TimeExpression": {
+          "$id": "34",
+          "$type": "NINA.Sequencer.Logic.Expression, NINA.Sequencer",
+          "Definition": "2"
+        },
+        "Parent": {
+          "$ref": "1"
+        },
+        "ErrorBehavior": 0,
+        "Attempts": 1,
+        "Time": 2.0,
+        "TimeDefinition": "2"
+      },
+      {
         "SelectedDevice": "Safety Monitor",
         "Parent": {
           "$ref": "1"
@@ -208,7 +313,7 @@
     ]
   },
   "Triggers": {
-    "$id": "23",
+    "$id": "36",
     "$type": "System.Collections.ObjectModel.ObservableCollection`1[[NINA.Sequencer.Trigger.ISequenceTrigger, NINA.Sequencer]], System.ObjectModel",
     "$values": []
   },
